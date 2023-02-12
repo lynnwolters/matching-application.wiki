@@ -26,3 +26,7 @@ Als ik opzoek ben naar een werknemer dan wil ik iemand vinden die goed bij het b
 ## Gekozen Feature
 
 Profiel aanmaken werkzoekende
+
+## Naam Matching Application
+
+PixelJobs
