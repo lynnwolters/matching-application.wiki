@@ -16,5 +16,5 @@
 
 ## Overig
 
-* Proces
-* Ontvangen Feedback
+* [Proces](https://github.com/lynnwolters/matching-application/wiki/Proces)
+* [Ontvangen Feedback](https://github.com/lynnwolters/matching-application/wiki/Ontvangen-Feedback)
