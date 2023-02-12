@@ -1,4 +1,4 @@
-* [## Home](https://github.com/lynnwolters/matching-application/wiki)
+# [Home](https://github.com/lynnwolters/matching-application/wiki)
 
 ### Week 1
 
