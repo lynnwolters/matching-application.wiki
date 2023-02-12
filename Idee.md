@@ -13,15 +13,13 @@ Als ik opzoek ben naar een werknemer dan wil ik iemand vinden die goed bij het b
 
 ## Requirements
 
-- Profiel aanmaken werkzoekende
-- Profiel aanmaken bedrijf
-- Liken
-- Niet liken
+- Profiel aanmaken werkzoekende / bedrijf
+- Liken / niet liken
 - Een ster geven 
 - Chatten
 - Uitnodigen sollicitatie gesprek vanuit bedrijf
 - Profielen bekijken
-- Eigenschappen aan kunnen geven waar je naar opzoek bent zodat alleen die werkzoekende of bedrijven worden laten zien bij het liken
+- Filteren op waar je naar opzoek bent zodat je alleen die resultaten te zien krijgt
 
 ## Gekozen Feature
 
