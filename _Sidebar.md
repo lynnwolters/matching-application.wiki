@@ -16,6 +16,7 @@
 * [Key Tutorial.sh](https://github.com/lynnwolters/matching-application/wiki/Key-Tutorial.sh)
 * [Feedback Huiswerk](https://github.com/lynnwolters/matching-application/wiki/Feedback-Huiswerk)
 
-## Back-end Development
+# Overig
 
-## Front-end Development
+* Proces
+* Ontvangen Feedback
