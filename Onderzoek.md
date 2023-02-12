@@ -2,7 +2,7 @@
 
 Bedrijven en werkzoekenden in de digitale product ontwikkeling (websites, apps, webshops, software applicaties, serious games, games etc.)
 
-## Persona: Schets van klanten 
+## Persona: Schets van gebruikers 
 
 ## Literature Study: Relevante informatie vinden over digitale product ontwikkeling
 
