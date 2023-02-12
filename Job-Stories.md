@@ -1,7 +1,13 @@
+## Job Stories
+
 1. Als ik opzoek ben naar muziek wil ik nummers vinden met dezelfde sfeer als de nummers die ik al ken zodat ik nog meer kan ontdekken.
 2. Als ik een nieuw boek wil lezen wil ik dat het aan mijn voorkeuren voldoet zodat ik zeker weet dat het een goed boek is.
 3. Als ik een hond als huisdier wil nemen wil ik weten welke het beste bij mijn karakter past zodat ik zeker weet dat we beste maatjes worden.
 4. Als ik een nieuwe serie/film wil kijken wil ik dat het aan mijn voorkeuren voldoet zodat ik zeker weet dat het een goede serie/film is.
 5. Als ik een nieuwe reis wil boeken wil ik dat het aan mijn voorkeuren voldoet zodat ik zeker weet dat het een goede reis gaat worden.
 6. Als ik opzoek ben naar een werknemer dan wil ik iemand vinden die goed bij het bedrijf past zonder daar al teveel tijd aan te besteden zodat de plek vervuld kan worden en het bedrijf er niet onder lijdt. 
+
+## Gekozen Job Story
+
+Als ik opzoek ben naar een werknemer dan wil ik iemand vinden die goed bij het bedrijf past zonder daar al teveel tijd aan te besteden zodat de plek vervuld kan worden en het bedrijf er niet onder lijdt. 
 
