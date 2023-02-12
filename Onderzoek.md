@@ -6,6 +6,8 @@ Bedrijven en werkzoekenden in de digitale product ontwikkeling (websites, apps, 
 
 [Link](https://ibb.co/jW9Djtb)
 
+![Huub de Vries](https://user-images.githubusercontent.com/47858242/218318966-dd96c3c4-a188-486f-bc07-04963921b176.jpg)
+
 ## Literature Study: Relevante informatie vinden over digitale product ontwikkeling
 
 ### Wat is de digitale product ontwikkeling industrie?
