@@ -4,6 +4,8 @@ Bedrijven en werkzoekenden in de digitale product ontwikkeling (websites, apps, 
 
 ## Persona: Schets van gebruikers 
 
+[Link](https://ibb.co/jW9Djtb)
+
 ## Literature Study: Relevante informatie vinden over digitale product ontwikkeling
 
 ### Wat is de digitale product ontwikkeling industrie?
