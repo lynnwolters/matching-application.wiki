@@ -1,6 +1,6 @@
-## Literature Study: Relevante informatie vinden over creatieve branche
+## Literature Study: Relevante informatie vinden over digital design + developers industrie
 
-### Wat valt onder de creatieve industrie?
+### Wat valt onder de digital design + developers industrie?
 
 ## Benchmark Creation: Soortgelijke producten vergelijken
 
