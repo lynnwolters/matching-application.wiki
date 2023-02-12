@@ -1,10 +1,16 @@
-### Benchmark Creation (soortgelijke producten vergelijken)
+## Benchmark Creation (soortgelijke producten vergelijken)
 
-#### Fiverr
-specifiek iemand voor de opdracht kunnen vinden, snel kunnen beginnen, ‘cv’ van freelancers in kunnen zien, erg specifiek wat betreft banen in creatieve branche)
+### Fiverr
+* Specifiek iemand voor de opdracht kunnen vinden 
+* Snel kunnen beginnen 
+* ‘Cv’ van freelancers in kunnen zien
+* Erg specifiek wat betreft banen in creatieve branche
 
-#### Indeed
-filteren op eigenschappen baan, overzichtelijke informatie van baan,  veel details kunnen geven over de vacature)
+### Indeed
+* Filteren op eigenschappen baan 
+* Overzichtelijke informatie van baan  
+* Veel details kunnen geven over de vacature
 
-#### YoungOnes
-duidelijke marketing, zakelijke uitstraling)
+### YoungOnes
+* Duidelijke marketing 
+* Zakelijke uitstraling
