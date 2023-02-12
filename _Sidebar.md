@@ -2,9 +2,9 @@
 
 ## Week 1
 
-### License Kiezen
+### [License Kiezen](https://github.com/lynnwolters/matching-application/wiki/License-Kiezen)
 
-### Key Tutorial.sh
+### [Key Tutorial.sh](https://github.com/lynnwolters/matching-application/wiki/Key-Tutorial.sh)
 
 ### Concept
 
@@ -12,4 +12,4 @@
 * [Onderzoek](https://github.com/lynnwolters/matching-application/wiki/Onderzoek)
 * [Wireframe](https://github.com/lynnwolters/matching-application/wiki/Wireframe)
 
-### Feedback Huiswerk
+### [Feedback Huiswerk](https://github.com/lynnwolters/matching-application/wiki/Feedback-Huiswerk)
