@@ -20,7 +20,7 @@
 
 ## Front-end Development Huiswerk
 
-## Overig
+## Journal
 
 * [Proces](https://github.com/lynnwolters/matching-application/wiki/Proces)
 * [Ontvangen Feedback](https://github.com/lynnwolters/matching-application/wiki/Ontvangen-Feedback)
