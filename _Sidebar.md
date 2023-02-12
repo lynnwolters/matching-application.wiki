@@ -1,6 +1,6 @@
 # [Home](https://github.com/lynnwolters/matching-application/wiki)
 
-## Week 1
+## Week 1 (Project Tech)
 
 ### Concept
 
