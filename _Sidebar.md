@@ -14,7 +14,7 @@
 * [Key Tutorial.sh](https://github.com/lynnwolters/matching-application/wiki/Key-Tutorial.sh)
 * [Feedback Huiswerk](https://github.com/lynnwolters/matching-application/wiki/Feedback-Huiswerk)
 
-## Overig
+## Overig (Alle Vakken)
 
 * [Proces](https://github.com/lynnwolters/matching-application/wiki/Proces)
 * [Ontvangen Feedback](https://github.com/lynnwolters/matching-application/wiki/Ontvangen-Feedback)
