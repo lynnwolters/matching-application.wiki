@@ -1,12 +1,10 @@
 ## Doelgroep
 
-Bedrijven en werkzoekenden in de digital design + developers industrie
+Bedrijven en werkzoekenden in de digitale product ontwikkeling (websites, apps, webshops, software applicaties, serious games, games etc.)
 
-## Literature Study: Relevante informatie vinden over digital design + developers industrie
+## Literature Study: Relevante informatie vinden over digitale product ontwikkeling
 
-### Wat valt onder de digital design + developers industrie?
-
-Volgens Levanier (2020) 
+### Wat valt onder de digitale product ontwikkeling industrie?
 
 ## Benchmark Creation: Soortgelijke producten vergelijken
 
@@ -26,5 +24,3 @@ Volgens Levanier (2020)
 * Zakelijke uitstraling
 
 ## Bronnenlijst
-
-Levanier, J. (2020). What is digital design? An in-depth look at a complex field. 99designs. Geraadpleegd op 12 februari 2023, van https://99designs.nl/blog/web-digital/digital-design/
