@@ -1,6 +1,6 @@
 # [Home](https://github.com/lynnwolters/matching-application/wiki)
 
-## Project Tech
+## Project Tech Huiswerk
 
 ### Week 1
 
@@ -15,6 +15,10 @@
 * [License Kiezen](https://github.com/lynnwolters/matching-application/wiki/License-Kiezen)
 * [Key Tutorial.sh](https://github.com/lynnwolters/matching-application/wiki/Key-Tutorial.sh)
 * [Feedback Huiswerk](https://github.com/lynnwolters/matching-application/wiki/Feedback-Huiswerk)
+
+## Back-end Development Huiswerk
+
+## Front-end Development Huiswerk
 
 ## Overig
 
