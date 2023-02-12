@@ -1,3 +1,3 @@
 ### Week 1
 
-* [Idee] (https://github.com/lynnwolters/matching-application/wiki/Idee)
+* [[Idee](https://github.com/lynnwolters/matching-application/wiki/Idee)] 
