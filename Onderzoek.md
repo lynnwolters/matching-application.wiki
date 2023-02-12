@@ -2,7 +2,7 @@
 
 Bedrijven en werkzoekenden in de digitale product ontwikkeling (websites, apps, webshops, software applicaties, serious games, games etc.)
 
-## Persona: Schets van gebruikers 
+## Persona: Schets van gemiddelde doelgroep
 
 [Link](https://ibb.co/jW9Djtb)
 
