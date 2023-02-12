@@ -11,7 +11,7 @@
 
 Als ik opzoek ben naar een werknemer dan wil ik iemand vinden die goed bij het bedrijf past zonder daar al teveel tijd aan te besteden zodat de plek vervuld kan worden en het bedrijf er niet onder lijdt. 
 
-## Requirements Voor Idee
+## Requirements
 
 - Profiel aanmaken werkzoekende
 - Profiel aanmaken bedrijf
