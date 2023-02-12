@@ -22,3 +22,7 @@ Als ik opzoek ben naar een werknemer dan wil ik iemand vinden die goed bij het b
 - Uitnodigen sollicitatie gesprek vanuit bedrijf
 - Profielen bekijken
 - Eigenschappen aan kunnen geven waar je naar opzoek bent zodat alleen die werkzoekende of bedrijven worden laten zien bij het liken
+
+## Gekozen Feature
+
+Profiel aanmaken
