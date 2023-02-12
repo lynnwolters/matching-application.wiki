@@ -1,14 +1,16 @@
 # [Home](https://github.com/lynnwolters/matching-application/wiki)
 
-## Week 1 (Project Tech)
+## Project Tech
 
-### Concept
+### Week 1
+
+#### Concept
 
 * [Idee](https://github.com/lynnwolters/matching-application/wiki/Idee)
 * [Onderzoek](https://github.com/lynnwolters/matching-application/wiki/Onderzoek)
 * [Interface](https://github.com/lynnwolters/matching-application/wiki/Interface)
 
-### Overig Huiswerk
+#### Overig Huiswerk
 
 * [License Kiezen](https://github.com/lynnwolters/matching-application/wiki/License-Kiezen)
 * [Key Tutorial.sh](https://github.com/lynnwolters/matching-application/wiki/Key-Tutorial.sh)
