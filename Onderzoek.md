@@ -1,3 +1,7 @@
+## Doelgroep
+
+Bedrijven en werkzoekenden in de digital design + developers industrie
+
 ## Literature Study: Relevante informatie vinden over digital design + developers industrie
 
 ### Wat valt onder de digital design + developers industrie?
