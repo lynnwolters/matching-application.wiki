@@ -1,4 +1,6 @@
-## Benchmark Creation (soortgelijke producten vergelijken)
+## Literature Study: Relevante informatie vinden over creatieve branche
+
+## Benchmark Creation: Soortgelijke producten vergelijken
 
 ### Fiverr
 * Specifiek iemand voor de opdracht kunnen vinden 
