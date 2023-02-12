@@ -29,4 +29,4 @@ Profiel aanmaken werkzoekende
 
 ## Naam Matching Application
 
-PixelJobs
+PixelWork
