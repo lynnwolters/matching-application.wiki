@@ -1,5 +1,7 @@
 ## Literature Study: Relevante informatie vinden over creatieve branche
 
+### Wat valt onder de creatieve industrie?
+
 ## Benchmark Creation: Soortgelijke producten vergelijken
 
 ### Fiverr
@@ -16,3 +18,5 @@
 ### YoungOnes
 * Duidelijke marketing 
 * Zakelijke uitstraling
+
+## Bronnenlijst
