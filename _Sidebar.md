@@ -1,6 +1,6 @@
 # [Home](https://github.com/lynnwolters/matching-application/wiki)
 
-### Project Tech Huiswerk
+## Project Tech Huiswerk
 
 ### Week 1
 
@@ -16,11 +16,11 @@
 * [Key Tutorial.sh](https://github.com/lynnwolters/matching-application/wiki/Key-Tutorial.sh)
 * [Feedback Huiswerk](https://github.com/lynnwolters/matching-application/wiki/Feedback-Huiswerk)
 
-### Back-end Development Huiswerk
+## Back-end Development Huiswerk
 
-### Front-end Development Huiswerk
+## Front-end Development Huiswerk
 
-### Journal
+## Journal
 
 * [Proces](https://github.com/lynnwolters/matching-application/wiki/Proces)
 * [Ontvangen Feedback](https://github.com/lynnwolters/matching-application/wiki/Ontvangen-Feedback)
