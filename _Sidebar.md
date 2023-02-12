@@ -1,8 +1,6 @@
 ## [Home](https://github.com/lynnwolters/matching-application/wiki)
 
-# Week 1
-
-## Project Tech
+## Week 1
 
 ### Concept
 
@@ -16,7 +14,7 @@
 * [Key Tutorial.sh](https://github.com/lynnwolters/matching-application/wiki/Key-Tutorial.sh)
 * [Feedback Huiswerk](https://github.com/lynnwolters/matching-application/wiki/Feedback-Huiswerk)
 
-# Overig
+## Overig
 
 * Proces
 * Ontvangen Feedback
