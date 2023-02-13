@@ -1,1 +1,5 @@
 ## Week 1
+
+### Project Tech
+
+In de eerste week ben ik aan de slag gegaan met het bedenken van mijn concept voor mijn matching application. Ik heb een aantal job stories bedacht en uiteindelijk het idee gekozen dat ik het interessants vond: een matching application voor bedrijven en werkzoekende in de digitale product ontwikkeling industrie. Met deze applicatie vindt je op een snelle manier een nieuwe werknemer of baan die goed bij je past. De functie die ik ga uitwerken is het aanmaken van een profiel als werkzoekende. Ik heb een klein onderzoek gedaan a.d.h.v. CMD Methods kaarten en op basis daarvan heb ik wireframes van mijn functie gemaakt. De styleguide en screendesigns moeten nog gerealiseerd worden maar dat doe ik pas nadat mijn idee is goed gekeurd.
