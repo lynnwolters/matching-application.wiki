@@ -6,8 +6,6 @@
 * [Onderzoek](https://github.com/lynnwolters/matching-application/wiki/Onderzoek)
 * [Interface](https://github.com/lynnwolters/matching-application/wiki/Interface)
 
-* [Key Tutorial.sh](https://github.com/lynnwolters/matching-application/wiki/Key-Tutorial.sh)
-
 ## Journal
 
 * [Proces](https://github.com/lynnwolters/matching-application/wiki/Proces)
