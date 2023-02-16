@@ -6,9 +6,6 @@
 * [Onderzoek](https://github.com/lynnwolters/matching-application/wiki/Onderzoek)
 * [Interface](https://github.com/lynnwolters/matching-application/wiki/Interface)
 
-## Overig Huiswerk
-
-* [License Kiezen](https://github.com/lynnwolters/matching-application/wiki/License-Kiezen)
 * [Key Tutorial.sh](https://github.com/lynnwolters/matching-application/wiki/Key-Tutorial.sh)
 
 ## Journal
