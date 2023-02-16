@@ -25,12 +25,12 @@ Ik kon helaas niet aanwezig zijn bij de eerste les van front-end development, ge
 
 ##### Progressive enhancement in mijn applicatie
 
-* What will be done server-side, what will be done client-side?
+_* What will be done server-side, what will be done client-side?_
 Bij de client-side wil ik zorgen dat de applicatie op elke browser / device responsive en toegankelijk is. Als het om de server-side gaat, wil ik voornamelijk letten op de performance van de applicatie, zodat deze op elk device lekker loop.
 
-* Are you going to use web API's on the client to enhance the user experience?
+_* Are you going to use web API's on the client to enhance the user experience?_
 Als de API's noodzakelijk zijn voor mijn applicatie, dan zal ik ze alleen gebruiken als ze compatible zijn met elke browser. API's die niet noodzakelijk zijn, maar wel de user experience verbeteren voor de devices die dat aan kunnen, wil ik ook gaan gebruiken. 
 
-* What will happen if JavaScript is disabled? Will it degrade gracefully to HTML & CSS?
+_* What will happen if JavaScript is disabled? Will it degrade gracefully to HTML & CSS?_
 Bij mijn functie (profiel aanmaken) is het gebruik van JavaScript erg handig. Dit omdat ik veel aan de slag ga met input fields. Ik heb in een artikel gelezen dat input fields wel werken zonder JavaScript alleen dat de gebruiker moet wachten op een response vanuit de server. Met JavaScript kan je aan de gebruiker al laten weten of de ingevulde data correct is, dit zal dan wegvallen. 
 
