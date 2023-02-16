@@ -18,12 +18,12 @@ Ik kon helaas niet aanwezig zijn bij de eerste les van front-end development, ge
 
 #### Overig huiswerk:
 
-_Codepens_
+##### Codepens
 
 * [Datatypes Cardio Codepen](https://codepen.io/lynnwolters/pen/LYJVpmR)
 * [ES6 Mission Codepen](https://codepen.io/lynnwolters/pen/PodqPwm)
 
-_Klein onderzoek over progressive enhancement_
+##### Progressive enhancement in mijn applicatie
 
 * What will be done server-side, what will be done client-side?
 Bij de client-side wil ik zorgen dat de applicatie op elke browser / device responsive en toegankelijk is. Als het om de server-side gaat, wil ik voornamelijk letten op de performance van de applicatie, zodat deze op elk device lekker loop.
