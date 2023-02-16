@@ -18,10 +18,10 @@ Ik kon helaas niet aanwezig zijn bij de eerste les van front-end development, ge
 
 #### Overig huiswerk:
 
-Codepens
+_Codepens_
 
 * [Datatypes Cardio Codepen](https://codepen.io/lynnwolters/pen/LYJVpmR)
 * [ES6 Mission Codepen](https://codepen.io/lynnwolters/pen/PodqPwm)
 
-Klein onderzoek over progressive enhancement
+_Klein onderzoek over progressive enhancement_
 
