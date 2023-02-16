@@ -2,9 +2,7 @@
 
 ## Project Tech Huiswerk
 
-### Week 1
-
-#### Concept
+### Concept
 
 * [Idee](https://github.com/lynnwolters/matching-application/wiki/Idee)
 * [Onderzoek](https://github.com/lynnwolters/matching-application/wiki/Onderzoek)
