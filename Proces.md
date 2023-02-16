@@ -7,3 +7,7 @@ In de eerste week ben ik aan de slag gegaan met het bedenken van mijn concept vo
 ### Back-end Development
 
 Het huiswerk van week 1 van back-end development vond ik erg moeilijk. Ik heb geprobeerd d.m.v. resources en videos om er zelf uit te komen maar ik heb uiteindelijk gewacht tot de volgende les om vragen te stellen. Gelukkig werd al het huiswerk besproken waardoor ik uiteindelijk weer bijliep. Ik heb een package.json aangemaakt en ingevuld, NPM packages geïnstalleerd en geprobeerd, nodemon geinstalleerd, scripts ingevuld en een .gitignore / server aangemaakt. 
+
+### Front-end Development
+
+Ik kon helaas niet aanwezig zijn bij de eerste les van front-end development, gelukkig is de documentatie in Github erg goed en duidelijk beschreven waardoor ik alles thuis in kon halen. Ik heb veel artikelen gelezen over ES5 > ES6, de DOM, progressive enhancement (wat erg interessant is) en operators / datatypes. Daarnaast heb ik de Codepen opdracht gemaakt en een klein onderzoek gedaan + vragen beantwoord over progressive enhancement.
