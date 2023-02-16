@@ -18,6 +18,6 @@ Ik kon helaas niet aanwezig zijn bij de eerste les van front-end development, ge
 
 #### Overig huiswerk:
 
-[Datatypes Cardio Codepen](https://codepen.io/lynnwolters/pen/LYJVpmR)
-[ES6 Mission Codepen](https://codepen.io/lynnwolters/pen/PodqPwm)
+* [Datatypes Cardio Codepen](https://codepen.io/lynnwolters/pen/LYJVpmR)
+* [ES6 Mission Codepen](https://codepen.io/lynnwolters/pen/PodqPwm)
 
