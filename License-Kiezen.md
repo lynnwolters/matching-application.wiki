@@ -1,1 +1,0 @@
-Voor mijn matching application heb ik de volgende license gekozen: BSD 3-Clause License. Dit omdat iedereen mijn code mag gebruiken en editten mits je wel kan zien dat de originele code van mij is en ik daarvoor de credits krijg.
