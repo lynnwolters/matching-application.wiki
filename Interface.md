@@ -4,5 +4,6 @@
 
 ## Screendesigns
 
-![Frame 2](https://user-images.githubusercontent.com/47858242/219610200-e83a30d1-77d9-4a2d-88fa-5b0223f7cd66.jpg)
+![Frame 2](https://user-images.githubusercontent.com/47858242/219620744-b2970339-c6f9-4e9d-9600-f0177cf9e587.jpg)
+
 
