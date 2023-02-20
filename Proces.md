@@ -34,3 +34,11 @@ Als de API's noodzakelijk zijn voor mijn applicatie, dan zal ik ze alleen gebrui
 _* What will happen if JavaScript is disabled? Will it degrade gracefully to HTML & CSS?_
 Bij mijn functie (profiel aanmaken) is het gebruik van JavaScript erg handig. Dit omdat ik veel aan de slag ga met input fields. Ik heb in een artikel gelezen dat input fields wel werken zonder JavaScript alleen dat de gebruiker moet wachten op een response vanuit de server. Met JavaScript kan je aan de gebruiker al laten weten of de ingevulde data correct is, dit zal dan wegvallen. 
 
+## Week 2
+
+### Project Tech
+
+Journal
+
+Commit plan
+
