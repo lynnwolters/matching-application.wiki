@@ -26,4 +26,4 @@ Ben ik nog niet tegengekomen.
 / 
 
 ### Did you have any merge conflicts or problems when merging?
-Tot nu toe nog niet!
+Tot nu toe heb ik één probleem tijdens het mergen ervaren: "You have divergent branches and need to specify how to reconcile them". Het betekende dat ik changes op mijn remote branch had maar nog niet locaal. Ik heb dit opgelost door de volgende command lines in te typen: git config pull.rebase true # rebase en daarna git pull. Op deze manier kon ik weer committen naar Github. De oplossing had ik van [dit](https://rakeshjain-devops.medium.com/fix-to-tip-of-your-current-branch-is-behind-its-remote-counterpart-git-error-eb75f719c2d5) artikel.
