@@ -11,10 +11,14 @@
 ## Server-side
 
 * [Templating engine](https://github.com/lynnwolters/matching-application/wiki/Templating-engine)
+* [Application Structure](https://github.com/lynnwolters/matching-application/wiki/Application-Structure)
+* [Database Structure](https://github.com/lynnwolters/matching-application/wiki/Database-Structure)
 
 ## Client-side
 
-* [Progressive enhancement](https://github.com/lynnwolters/matching-application/wiki/Progressive-enhancement)
+* [Progressive Enhancement](https://github.com/lynnwolters/matching-application/wiki/Progressive-enhancement)
+* [API's Research](https://github.com/lynnwolters/matching-application/wiki/API's-Research)
+* [Client-side Component](https://github.com/lynnwolters/matching-application/wiki/Client-Side-Component)
 
 ## Meta
 
