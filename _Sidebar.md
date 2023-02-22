@@ -6,11 +6,15 @@
 
 ## Configuratie
 
-[Version control](https://github.com/lynnwolters/matching-application/wiki/Version-control)
+* [Version control](https://github.com/lynnwolters/matching-application/wiki/Version-control)
 
 ## Server-side
 
+* [Templating engine](https://github.com/lynnwolters/matching-application/wiki/Templating-engine)
+
 ## Client-side
+
+* [Progressive enhancement](https://github.com/lynnwolters/matching-application/wiki/Progressive-enhancement)
 
 ## Meta
 
