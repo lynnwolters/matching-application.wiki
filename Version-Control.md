@@ -4,7 +4,11 @@
 Tot nu toe nog niet maar naarmate de code complexer wordt wil ik dat wel gaan gebruiken.
 
 ### How do you write your commit messages?
-Mijn commit strategie was eerst op een zo concreet mogelijke manier uitleggen wat er veranderd is. Na het lezen van [dit](https://cbea.ms/git-commit/) artikel, ben ik mijn strategie aan gaan passen omdat de andere te onduidelijk was. 
+Mijn commit strategie was eerst op een zo concreet mogelijke manier uitleggen wat er veranderd is. Na het lezen van [dit](https://cbea.ms/git-commit/) artikel, ben ik mijn strategie aan gaan passen omdat de andere te onduidelijk was. Mijn nieuwe commit plan gaat als volgt:
+
+* Naam, datum / tijd en versie van commit bovenaan
+* Een titel toevoegen van ongeveer 50 karakters in hoofdletters
+* Een opsomming geven van wat er veranderd is en waarom 
 
 ### When do you commit?
 Als ik een 'groot deel' heb geprogrammeerd wat gemiddeld 3 keer op een dag is. Met een 'groot deel' bedoel ik een feature of sectie die ik af heb, bijvoorbeeld iets responsive hebben gemaakt of een feature heb gebouwd die werkt. Kleinere commits komen ook voor, dit als ik in de tussentijd iets moet aanpassen of als ik moet stoppen. 
