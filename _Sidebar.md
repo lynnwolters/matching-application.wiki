@@ -22,5 +22,6 @@
 
 ## Meta
 
-* [Process](https://github.com/lynnwolters/matching-application/wiki/Proces)
 * [Feedback](https://github.com/lynnwolters/matching-application/wiki/Ontvangen-Feedback)
+* [Process](https://github.com/lynnwolters/matching-application/wiki/Proces)
+* [Resources](https://github.com/lynnwolters/matching-application/wiki/Resources)
