@@ -14,7 +14,7 @@ Het huiswerk van week 1 van back-end development vond ik erg moeilijk. Ik heb ge
 
 ### Front-end Development
 
-Ik kon helaas niet aanwezig zijn bij de eerste les van front-end development, gelukkig is de documentatie in Github erg goed en duidelijk beschreven waardoor ik alles thuis in kon halen. Ik heb veel artikelen gelezen over ES5 > ES6, de DOM, progressive enhancement (wat erg interessant is) en operators / datatypes. Daarnaast heb ik de Codepen opdrachten gemaakt en een klein onderzoek gedaan + vragen beantwoord over progressive enhancement zie: (https://github.com/lynnwolters/matching-application/wiki/Progressive-Enhancement).
+Ik kon helaas niet aanwezig zijn bij de eerste les van front-end development, gelukkig is de documentatie in Github erg goed en duidelijk beschreven waardoor ik alles thuis in kon halen. Ik heb veel artikelen gelezen over ES5 > ES6, de DOM, progressive enhancement (wat erg interessant is) en operators / datatypes. Daarnaast heb ik de Codepen opdrachten gemaakt en een klein onderzoek gedaan + vragen beantwoord over progressive enhancement zie: [Progressive Enhancement](https://github.com/lynnwolters/matching-application/wiki/Progressive-Enhancement)).
 
 #### Overig huiswerk:
 
