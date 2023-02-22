@@ -13,7 +13,7 @@
 
 De reden dat ik voor deze job story heb gekozen is omdat ik deze het meest realistisch vind en ik het idee heb dat dit ook écht gebruik kan worden als het helemaal ontwikkeld zou worden.
 
-## Requirements
+## Features
 
 * Profiel aanmaken werkzoekende
 * Profiel aanmaken bedrijf
@@ -28,6 +28,23 @@ De reden dat ik voor deze job story heb gekozen is omdat ik deze het meest reali
 ## Gekozen Feature
 
 Profiel aanmaken werkzoekende
+
+## Requirements Voor Feature a.d.h.v. MoSCoW-methode
+
+### Must Haves
+* Input fields om informatie in te vullen
+* Profiel foto kunnen uploaden
+* Informatie opslaan
+* Profiel kunnen aanpassen
+
+### Should Haves
+* Animaties
+
+### Could Haves
+* Extra input fields aanmaken voor jezelf
+
+### Won't Haves
+* Responsiveness
 
 ## Naam Matching Application
 
