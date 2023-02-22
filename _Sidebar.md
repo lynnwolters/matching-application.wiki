@@ -6,7 +6,7 @@
 
 ## Configuration
 
-* [Version Control](https://github.com/lynnwolters/matching-application/wiki/Version-control)
+* [Version Control](https://github.com/lynnwolters/matching-application/wiki/Version-Control)
 * [Local Dev Environment](https://github.com/lynnwolters/matching-application/wiki/Local-Dev-Environment)
 * [Linters and Standards](https://github.com/lynnwolters/matching-application/wiki/Linters-and-Standards)
 * [Deployment](https://github.com/lynnwolters/matching-application/wiki/Deployment)
@@ -25,6 +25,6 @@
 
 ## Meta
 
-* [Feedback](https://github.com/lynnwolters/matching-application/wiki/Ontvangen-Feedback)
-* [Process](https://github.com/lynnwolters/matching-application/wiki/Proces)
+* [Feedback](https://github.com/lynnwolters/matching-application/wiki/Feedback)
+* [Process](https://github.com/lynnwolters/matching-application/wiki/Process)
 * [Resources](https://github.com/lynnwolters/matching-application/wiki/Resources)
