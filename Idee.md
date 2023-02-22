@@ -9,7 +9,7 @@
 
 ## Gekozen Job Story
 
-Als ik opzoek ben naar een werknemer dan wil ik iemand vinden die goed bij het bedrijf past zonder daar al teveel tijd aan te besteden zodat de plek vervuld kan worden en het bedrijf er niet onder lijdt. 
+"Als ik opzoek ben naar een werknemer dan wil ik iemand vinden die goed bij het bedrijf past zonder daar al teveel tijd aan te besteden zodat de plek vervuld kan worden en het bedrijf er niet onder lijdt." 
 
 De reden dat ik voor deze job story heb gekozen is omdat ik deze het meest realistisch vind en ik het idee heb dat dit ook écht gebruik kan worden als het helemaal ontwikkeld zou worden.
 
