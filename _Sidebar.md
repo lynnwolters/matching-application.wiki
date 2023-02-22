@@ -1,5 +1,3 @@
-# [Home](https://github.com/lynnwolters/matching-application/wiki)
-
 ## Concept
 
 * [Idee](https://github.com/lynnwolters/matching-application/wiki/Idee)
