@@ -27,5 +27,5 @@ Ik kon helaas niet aanwezig zijn bij de eerste les van front-end development, ge
 
 ### Project Tech
 
-In week 2 van Project Tech ben ik begonnen met het bouwen van mijn applicatie in HTML en CSS. Daarnaast heb ik mij ingelezen in Markdown en vervolgens een Read.me aangemaakt, ook heb ik de artikelen in het huiswerk gelezen en een commit plan opgesteld zie:  \[Version Control](https://github.com/lynnwolters/matching-application/wiki/Version-Control).
+In week 2 van Project Tech ben ik begonnen met het bouwen van mijn applicatie in HTML en CSS. Daarnaast heb ik mij ingelezen in Markdown en vervolgens een Read.me voor mijn project aangemaakt, ook heb ik de artikelen in het huiswerk gelezen en een commit plan opgesteld zie:  \[Version Control](https://github.com/lynnwolters/matching-application/wiki/Version-Control).
 
