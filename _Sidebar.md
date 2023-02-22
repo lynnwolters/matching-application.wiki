@@ -1,7 +1,7 @@
 ## Concept
 
-* [Idee](https://github.com/lynnwolters/matching-application/wiki/Idee)
-* [Onderzoek](https://github.com/lynnwolters/matching-application/wiki/Onderzoek)
+* [Idea](https://github.com/lynnwolters/matching-application/wiki/Idee)
+* [Research](https://github.com/lynnwolters/matching-application/wiki/Onderzoek)
 * [Interface](https://github.com/lynnwolters/matching-application/wiki/Interface)
 
 ## Configuration
@@ -19,4 +19,4 @@
 ## Meta
 
 * [Proces](https://github.com/lynnwolters/matching-application/wiki/Proces)
-* [Ontvangen Feedback](https://github.com/lynnwolters/matching-application/wiki/Ontvangen-Feedback)
+* [Feedback](https://github.com/lynnwolters/matching-application/wiki/Ontvangen-Feedback)
