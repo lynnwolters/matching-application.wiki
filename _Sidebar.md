@@ -6,6 +6,8 @@
 
 ## Configuratie
 
+[Version control](https://github.com/lynnwolters/matching-application/wiki/Version-control)
+
 ## Server-side
 
 ## Client-side
