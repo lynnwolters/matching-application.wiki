@@ -4,6 +4,12 @@
 * [Onderzoek](https://github.com/lynnwolters/matching-application/wiki/Onderzoek)
 * [Interface](https://github.com/lynnwolters/matching-application/wiki/Interface)
 
+## Configuratie
+
+## Server-side
+
+## Client-side
+
 ## Meta
 
 * [Proces](https://github.com/lynnwolters/matching-application/wiki/Proces)
