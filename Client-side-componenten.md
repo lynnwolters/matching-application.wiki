@@ -28,4 +28,12 @@ Als JavaScript het niet meer doet, dan krijgt de client a.d.h.v. wat ik hierbove
 
 ## Werken de enhancement functies in alle browsers?
 
+Ik heb de futures in Chrome, Safari en FireFox getest, in deze veelgebruikte browsers werken de enhancement features. Daarnaast heb ik gekeken naar de website [Can I Use](https://caniuse.com/?search=%3Ainvalid). Deze website verteld precies welke HTML/CSS functies op welke browsers werken en welke versie. :valid en :invalid werken op elke browser versie die op het moment is uitgebracht. Dat geldt hetzelfde voor de required,"title" en "pattern" attributes. Ofwel, alle enhancement functies werken op elke browsers.
+
 ## Wat voor features van ES6 gebruik je?
+
+* De let en const keywords
+* Arrow functions
+* Geen dubbele aanhalingstekens bij string maar enkele
+* Geen ';' teken meer bij einde van zinnen
+* Template literals
