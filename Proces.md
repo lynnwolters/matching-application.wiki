@@ -66,7 +66,7 @@ Week 4
 * Read.me in orde gemaakt
 
 ### Back-end Development
-* Ervoor gezorgd dat data blijft staan als je form opnieuw sumbit
+* Ervoor gezorgd dat data blijft staan als je form opnieuw submit
 
 ### Front-end Development
 * Progressive enhancement toegepast
