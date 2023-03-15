@@ -39,7 +39,7 @@
 
 * Route voor elke pagina aangemaakt
 * Static files aangemaakt
-* Templating engine [gekozen]
-* Dynamische data inladen d.m.v. EJS templating(https://github.com/lynnwolters/matching-application/wiki/Templating-engine)
+* Templating engine [gekozen](https://github.com/lynnwolters/matching-application/wiki/Templating-engine)
+* Dynamische data inladen d.m.v. EJS templating
 
 ### Front-end Development
