@@ -7,8 +7,8 @@
 ## Configuration
 
 * [Versie beheer](https://github.com/lynnwolters/matching-application/wiki/Versie-Beheer)
-* [Local Dev Environment](https://github.com/lynnwolters/matching-application/wiki/Local-Dev-Environment)
-* [Linters and Standards](https://github.com/lynnwolters/matching-application/wiki/Linters-and-Standards)
+* [Local dev environment](https://github.com/lynnwolters/matching-application/wiki/Local-Dev-Environment)
+* [Linters en standards](https://github.com/lynnwolters/matching-application/wiki/Linters-en-Standards)
 * [Deployment](https://github.com/lynnwolters/matching-application/wiki/Deployment)
 
 ## Server-side
