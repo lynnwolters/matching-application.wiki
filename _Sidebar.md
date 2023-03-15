@@ -14,8 +14,8 @@
 ## Server-side
 
 * [Templating engine](https://github.com/lynnwolters/matching-application/wiki/Templating-engine)
-* [Application structure](https://github.com/lynnwolters/matching-application/wiki/Application-Structure)
-* [Database structure](https://github.com/lynnwolters/matching-application/wiki/Database-Structure)
+* [Applicatie structuur](https://github.com/lynnwolters/matching-application/wiki/Applicatie-structuur)
+* [Database structuur](https://github.com/lynnwolters/matching-application/wiki/Database-structuur)
 
 ## Client-side
 
