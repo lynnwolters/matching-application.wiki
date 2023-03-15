@@ -32,6 +32,8 @@ Ik heb de futures in Chrome, Safari en FireFox getest, in deze veelgebruikte bro
 
 ## Wat voor features van ES6 gebruik je?
 
+Tijdens het schrijven van mijn code heb ik gebruik gemaakt van de volgende ES6 features:
+
 * De let en const keywords
 * Arrow functions
 * Geen dubbele aanhalingstekens bij string maar enkele
