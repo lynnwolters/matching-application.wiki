@@ -6,7 +6,7 @@
 
 ## Configuration
 
-* [Version Control](https://github.com/lynnwolters/matching-application/wiki/Version-Control)
+* [Versie beheer](https://github.com/lynnwolters/matching-application/wiki/Versie-Beheer)
 * [Local Dev Environment](https://github.com/lynnwolters/matching-application/wiki/Local-Dev-Environment)
 * [Linters and Standards](https://github.com/lynnwolters/matching-application/wiki/Linters-and-Standards)
 * [Deployment](https://github.com/lynnwolters/matching-application/wiki/Deployment)
