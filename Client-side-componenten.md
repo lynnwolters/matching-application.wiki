@@ -20,7 +20,15 @@ Ik heb de volgende functies met HTML en CSS gemaakt om de ervaring te verbeteren
 * Verplichte velden hebben een rode rand als ze niet zijn ingevuld of niet op de juiste manier, dit d.m.v. de :invalid property
 * Verplichte velden die op de juiste manier zijn ingevuld krijgen een groene rand d.m.v. de :valid property
 
+<img width="485" alt="Scherm­afbeelding 2023-03-15 om 14 09 19" src="https://user-images.githubusercontent.com/47858242/225318316-802a29f8-4e0f-4659-8ee9-466f76ec5357.png">
+
 ## Wat is de fallback als JavaScript het niet meer doet?
+
+Als JavaScript het niet meer doet, dan krijgt de client a.d.h.v. wat ik hierboven heb beschreven, feedback te zien of het goed gaat of niet. Doordat ik de velden zo specifiek mogelijk heb gemaakt kunnen er haast geen fouten gemaakt worden als het formulier verzonden wordt. Daarnaast kan je niet je niet op de submit button klikken als je de vereiste velden niet hebt ingevuld of niet correct.
+
+<img width="485" alt="Scherm­afbeelding 2023-03-15 om 13 53 03" src="https://user-images.githubusercontent.com/47858242/225318888-bc026a11-5e5e-4c7c-abb7-ce74c0c9be14.png">
+
+
 
 ## Werken de enhancement functies in alle browsers?
 
