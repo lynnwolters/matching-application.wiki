@@ -32,3 +32,7 @@ Volgens Coursera (2022) zijn er vier soorten fases tijdens product ontwikkeling:
 ### YoungOnes
 * Duidelijke marketing 
 * Zakelijke uitstraling
+
+## Bronnenlijst
+
+Coursera. (2022, 5 augustus). A Guide to Product Development Jobs: Roles, Skills, Salaries. Geraadpleegd op 12 februari 2023, van https://www.coursera.org/articles/product-development-jobs
