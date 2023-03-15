@@ -1,6 +1,6 @@
 ## Concept
 
-* [Idea](https://github.com/lynnwolters/matching-application/wiki/Idea)
+* [Idee](https://github.com/lynnwolters/matching-application/wiki/Idee)
 * [Research](https://github.com/lynnwolters/matching-application/wiki/Research)
 * [Interface](https://github.com/lynnwolters/matching-application/wiki/Interface)
 
