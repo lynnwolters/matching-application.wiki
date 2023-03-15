@@ -1,4 +1,4 @@
-De data die naar mijn MongoDB wordt gestuurd is in principe alleen tekst/nummers of andere speciale tekens, alles wat je in een input field kunt zetten. Ik heb deze data op de volgende manier gestructureerd:
+De data die naar mijn MongoDB wordt gestuurd is in principe alleen tekst/nummers of speciale tekens, alles wat je in een input field kunt zetten. Ik heb deze data op de volgende manier gestructureerd:
 
 <img width="510" alt="Scherm­afbeelding 2023-03-15 om 19 58 30" src="https://user-images.githubusercontent.com/47858242/225415968-b9b35de0-168b-43d2-927a-f8e8d362f7ce.png">
 
