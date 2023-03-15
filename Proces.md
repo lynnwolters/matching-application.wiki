@@ -46,7 +46,7 @@
 * Onderzoek gedaan naar API's
 * API voor project gekozen
 
-Week 3
+## Week 3
 
 ### Project Tech
 * /
@@ -59,7 +59,7 @@ Week 3
 ### Front-end Development
 * Functie gemaakt in applicatie die ervoor zorgt dat de save-button pas te gebruiken is als je een verandering maakt of alle vereiste input velden hebt ingevuld
 
-Week 4
+## Week 4
 
 ### Project Tech
 * Wiki in orde gemaakt
