@@ -15,8 +15,8 @@ De reden dat ik voor deze job story heb gekozen is omdat ik deze het meest reali
 
 ## Features
 
-* Profiel aanmaken werkzoekende
-* Profiel aanmaken bedrijf
+* Profiel aanmaken / bewerken werkzoekende
+* Profiel aanmaken / bewerken bedrijf
 * Liken
 * Niet liken
 * Een ster geven 
@@ -27,7 +27,7 @@ De reden dat ik voor deze job story heb gekozen is omdat ik deze het meest reali
 
 ## Gekozen feature
 
-Profiel aanmaken werkzoekende
+Profiel aanmaken / bewerken werkzoekende
 
 ## Requirements voor feature a.d.h.v. MoSCoW-methode
 
