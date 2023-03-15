@@ -1,1 +1,5 @@
-/
+De data die naar mijn MongoDB wordt gestuurd is in principe alleen tekst/nummers of andere speciale tekens, alles wat je in een input field kunt zetten. Ik heb deze data op de volgende manier gestructureerd:
+
+<img width="510" alt="Scherm­afbeelding 2023-03-15 om 19 58 30" src="https://user-images.githubusercontent.com/47858242/225415968-b9b35de0-168b-43d2-927a-f8e8d362f7ce.png">
+
+Dit omdat ik de structuur van de applicatie wou aanhouden en het logisch is, de inputs field worden van boven naar beneden erin gezet. Op het moment worden alle input velden verstuurd als je op de save knop drukt. Als ik iets specifieks met één van de input velden data wou doen, dan zou ik dit apart moeten programmeren. Dit was alleen niet nodig voor mijn applicatie. Ik heb verder maar één collectie gebruikt om dat ik daar genoeg aan had. 
