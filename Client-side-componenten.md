@@ -12,6 +12,14 @@ Ik heb met JavaScript een functie gemaakt voor de submit button van het formulie
 
 ## Wat heb je met CSS uitgebreid om de client-side ervaring te verbeteren?
 
+Ik heb de volgende functies met HTML en CSS gemaakt om de ervaring te verbeteren:
+
+* Input velden met algemene informatie moeten verplicht worden ingevuld, dit heb ik gedaan met de 'required' attribute, daarnaast heb ik een '*' teken bij de velden gezet
+* Velden waarin alleen tekst en geen speciale tekens of nummers horen zoals de voornaam en achternaam heb ik gespicficeerd d.m.v. de "pattern" attribute, hiermee kan je instellen welke tekens in een field gebruikt mogen worden of niet
+* Velden die verplicht zijn heb ik extra uitleg gegeven als je erover heen hovert met de "title" attribute, deze verteld waar het input veld aan moet voldoen
+* Verplichte velden hebben een rode rand als ze niet zijn ingevuld of niet op de juiste manier, dit d.m.v. de :invalid property
+* Verplichte velden die op de juiste manier zijn ingevuld krijgen een groene rand d.m.v. de :valid property
+
 ## Wat is de fallback als JavaScript het niet meer doet?
 
 ## Werken de enhancement functies in alle browsers?
