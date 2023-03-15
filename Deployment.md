@@ -1,10 +1,11 @@
-## Onderzoek naar deployment methods
+## Onderzoek naar deployment services
+
+Een deployment service is een plan / richtlijn voor het implementeren van de code. Het kan worden gebruikt om de code te bouwen, testen, integreren of produceren. Bij een deployment service zit vaak een GUI, deze laat op een simpele manier zien wat er met de code gebeurd. Of het bijvoorbeeld is opgeslagen, welke versie het is, hoelaat het is opgeslagen, door wie etc... Verschillende deployment services zijn bijvoorbeeld GIT, Heroku, AWS en Azure. Elke service heeft zijn voor -en nadelen en zullen daarom voor iedereen anders zijn. De verschillen tussen deze services liggen met name in de functies die ze bieden of bijvoorbeeld de interface. 
 
 
+## Welke deployment service ik ga gebruiken
 
-## Welke deployment method ik ga gebruiken
-
-De deployment methode die ik ga gebruiken is Git. Deze methode wordt al vanaf het begin van het project aangeraden en daar werken ook de meeste mensen mee. Ik zou niet zo goed weten waarom ik zou moeten overstappen naar een andere methode. Alles wat ik namelijk nodig heb zit in Git. Het heeft een goede documentatie, ook voor errors. En daarnaast is het simpel te gebruiken, ook het opzetten van Git met GitHub.
+De deployment service die ik ga gebruiken is Git. Deze service wordt al vanaf het begin van het project aangeraden en daar werken ook de meeste mensen mee. Ik zou niet zo goed weten waarom ik zou moeten overstappen naar een andere service. Alles wat ik namelijk nodig heb zit in Git. Het heeft een goede documentatie, ook voor errors. En daarnaast is het simpel te gebruiken, ook het opzetten van Git met GitHub.
 
 ## Errors die ik ben tegengekomen
 
