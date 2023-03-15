@@ -23,7 +23,7 @@
 
 * Alle artikelen gelezen over ES5 > ES6, de DOM, progressive enhancement en operators / datatypes
 * Codepen opdrachten gemaakt: 
-[Datatypes Cardio Codepen](https://codepen.io/lynnwolters/pen/LYJVpmR) 
+[Datatypes Cardio Codepen](https://codepen.io/lynnwolters/pen/LYJVpmR) |
 [ES6 Mission Codepen](https://codepen.io/lynnwolters/pen/PodqPwm)
 * Klein onderzoek gedaan naar [progressive enhancement](https://github.com/lynnwolters/matching-application/wiki/Progressive-enhancement)
 
