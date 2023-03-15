@@ -4,7 +4,7 @@
 * [Onderzoek](https://github.com/lynnwolters/matching-application/wiki/Onderzoek)
 * [Interface](https://github.com/lynnwolters/matching-application/wiki/Interface)
 
-## Configuration
+## Configuratie
 
 * [Versie beheer](https://github.com/lynnwolters/matching-application/wiki/Versie-Beheer)
 * [Local dev environment](https://github.com/lynnwolters/matching-application/wiki/Local-Dev-Environment)
