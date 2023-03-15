@@ -1,4 +1,4 @@
-## Job Stories
+## Job stories
 
 1. Als ik opzoek ben naar muziek wil ik nummers vinden met dezelfde sfeer als de nummers die ik al ken zodat ik nog meer kan ontdekken.
 2. Als ik een nieuw boek wil lezen wil ik dat het aan mijn voorkeuren voldoet zodat ik zeker weet dat het een goed boek is.
@@ -7,7 +7,7 @@
 5. Als ik een nieuwe reis wil boeken wil ik dat het aan mijn voorkeuren voldoet zodat ik zeker weet dat het een goede reis gaat worden.
 6. Als ik opzoek ben naar een werknemer dan wil ik iemand vinden die goed bij het bedrijf past zonder daar al teveel tijd aan te besteden zodat de plek vervuld kan worden en het bedrijf er niet onder lijdt. 
 
-## Gekozen Job Story
+## Gekozen job story
 
 "Als ik opzoek ben naar een werknemer dan wil ik iemand vinden die goed bij het bedrijf past zonder daar al teveel tijd aan te besteden zodat de plek vervuld kan worden en het bedrijf er niet onder lijdt". 
 
@@ -25,27 +25,27 @@ De reden dat ik voor deze job story heb gekozen is omdat ik deze het meest reali
 * Profielen bekijken
 * Filteren op waar je naar opzoek bent zodat je alleen die resultaten te zien krijgt
 
-## Gekozen Feature
+## Gekozen feature
 
 Profiel aanmaken werkzoekende
 
-## Requirements Voor Feature a.d.h.v. MoSCoW-methode
+## Requirements voor feature a.d.h.v. MoSCoW-methode
 
-### Must Haves
+### Must haves
 * Input fields om informatie in te vullen
 * Profiel foto kunnen uploaden
 * Informatie opslaan
 * Profiel kunnen aanpassen
 
-### Should Haves
+### Should haves
 * Animaties
 
-### Could Haves
+### Could haves
 * Extra input fields aanmaken voor jezelf
 
-### Won't Haves
+### Won't haves
 * Responsiveness
 
-## Naam Matching Application
+## Naam matching application
 
 PixelJobs
