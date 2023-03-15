@@ -26,5 +26,5 @@
 ## Meta
 
 * [Feedback](https://github.com/lynnwolters/matching-application/wiki/Feedback)
-* [Process](https://github.com/lynnwolters/matching-application/wiki/Process)
-* [Resources](https://github.com/lynnwolters/matching-application/wiki/Resources)
+* [Proces](https://github.com/lynnwolters/matching-application/wiki/Proces)
+* [Bronnen](https://github.com/lynnwolters/matching-application/wiki/Bronnen)
