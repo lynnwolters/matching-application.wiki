@@ -2,9 +2,9 @@
 
 Ik heb met JavaScript een functie gemaakt voor de submit button van het formulier. Er zitten verschillende functies in waardoor de ervaring  beter wordt:
 
-* De submit button wordt groen als alle verplichte velden op de juiste manier zijn ingevuld
-* De submit button wordt rood als je een verplicht veld niet heb ingevuld of niet op de correcte manier
-* De submit button wordt groen als er een bewerking wordt gedaan, hij blijft grijs als je niks aanpast omdat er geen verandering is om op te slaan
+* De submit button wordt groen en is klikbaar als alle verplichte velden op de juiste manier zijn ingevuld
+* De submit button wordt rood en is niet klikbaar als je een verplicht veld niet heb ingevuld of niet op de correcte manier
+* De submit button wordt groen en klikbaar als er een bewerking wordt gedaan, hij blijft grijs en niet klikbaar als je niks aanpast omdat er geen verandering is om op te slaan
 
 <img width="493" alt="Scherm­afbeelding 2023-03-15 om 13 45 55" src="https://user-images.githubusercontent.com/47858242/225316582-93e13802-9f56-4a62-a3b8-2a7438628490.png">
 
@@ -27,8 +27,6 @@ Ik heb de volgende functies met HTML en CSS gemaakt om de ervaring te verbeteren
 Als JavaScript het niet meer doet, dan krijgt de client a.d.h.v. wat ik hierboven heb beschreven, feedback te zien of het goed gaat of niet. Doordat ik de velden zo specifiek mogelijk heb gemaakt kunnen er haast geen fouten gemaakt worden als het formulier verzonden wordt. Daarnaast kan je niet je niet op de submit button klikken als je de vereiste velden niet hebt ingevuld of niet correct.
 
 <img width="485" alt="Scherm­afbeelding 2023-03-15 om 13 53 03" src="https://user-images.githubusercontent.com/47858242/225318888-bc026a11-5e5e-4c7c-abb7-ce74c0c9be14.png">
-
-
 
 ## Werken de enhancement functies in alle browsers?
 
