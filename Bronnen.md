@@ -1,1 +1,3 @@
-/
+1. Coursera. (2022, 5 augustus). A Guide to Product Development Jobs: Roles, Skills, Salaries. Geraadpleegd op 12 februari 2023, van https://www.coursera.org/articles/product-development-jobs
+2. Garg, A. G. (2021, 21 juni). What Is Template Engine? Difference Between Handlebars And EJS Templating In Node JS. Medium. Geraadpleegd op 23 februari 2023, van https://gargaryan82000.medium.com/what-is-template-engine-difference-between-handlebars-and-ejs-templating-in-node-js-cb9cdd7cacb7
+
