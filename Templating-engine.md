@@ -8,4 +8,4 @@ EJS is vergelijkbaar met HTML waardoor het makkelijk is om te gebruiken. Het is 
 
 ## Bronnenlijst 
 
-Garg, A. G. (2021, 21 juni). What Is Template Engine? Difference Between Handlebars And EJS Templating In Node JS. Medium. Geraadpleegd op 23 februari 2023, van https://gargaryan82000.medium.com/what-is-template-engine-difference-between-handlebars-and-ejs-templating-in-node-js-cb9cdd7cacb7
+1. Garg, A. G. (2021, 21 juni). What Is Template Engine? Difference Between Handlebars And EJS Templating In Node JS. Medium. Geraadpleegd op 23 februari 2023, van https://gargaryan82000.medium.com/what-is-template-engine-difference-between-handlebars-and-ejs-templating-in-node-js-cb9cdd7cacb7
