@@ -8,8 +8,6 @@ Ik heb met JavaScript een functie gemaakt voor de submit button van het formulie
 
 <img width="493" alt="Scherm­afbeelding 2023-03-15 om 13 45 55" src="https://user-images.githubusercontent.com/47858242/225316582-93e13802-9f56-4a62-a3b8-2a7438628490.png">
 
-<img width="1170" alt="Scherm­afbeelding 2023-03-15 om 13 57 12" src="https://user-images.githubusercontent.com/47858242/225315484-e013599f-6b5a-4543-b50f-4cfa4f49dcdd.png">
-
 ## Wat heb je met CSS uitgebreid om de client-side ervaring te verbeteren?
 
 Ik heb de volgende functies met HTML en CSS gemaakt om de ervaring te verbeteren:
