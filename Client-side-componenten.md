@@ -36,6 +36,6 @@ Tijdens het schrijven van mijn code heb ik gebruik gemaakt van de volgende ES6 f
 
 * De let en const keywords
 * Arrow functions
-* Geen dubbele aanhalingstekens bij string maar enkele
+* Geen dubbele aanhalingstekens bij strings maar enkele
 * Geen ';' teken meer bij einde van zinnen
 * Template literals
