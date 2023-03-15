@@ -6,9 +6,9 @@
 
 ## Configuratie
 
-* [Versie beheer](https://github.com/lynnwolters/matching-application/wiki/Versie-Beheer)
-* [Local dev environment](https://github.com/lynnwolters/matching-application/wiki/Local-Dev-Environment)
-* [Linters en standards](https://github.com/lynnwolters/matching-application/wiki/Linters-en-Standards)
+* [Versie beheer](https://github.com/lynnwolters/matching-application/wiki/Versie-beheer)
+* [Local dev environment](https://github.com/lynnwolters/matching-application/wiki/Local-dev-environment)
+* [Linters en standards](https://github.com/lynnwolters/matching-application/wiki/Linters-en-standards)
 * [Deployment](https://github.com/lynnwolters/matching-application/wiki/Deployment)
 
 ## Server-side
