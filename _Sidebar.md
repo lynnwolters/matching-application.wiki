@@ -1,7 +1,7 @@
 ## Concept
 
 * [Idee](https://github.com/lynnwolters/matching-application/wiki/Idee)
-* [Research](https://github.com/lynnwolters/matching-application/wiki/Research)
+* [Onderzoek](https://github.com/lynnwolters/matching-application/wiki/Onderzoek)
 * [Interface](https://github.com/lynnwolters/matching-application/wiki/Interface)
 
 ## Configuration
