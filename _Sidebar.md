@@ -19,9 +19,9 @@
 
 ## Client-side
 
-* [Progressive Enhancement](https://github.com/lynnwolters/matching-application/wiki/Progressive-Enhancement)
-* [API's Research](https://github.com/lynnwolters/matching-application/wiki/API's-Research)
-* [Client-side Component](https://github.com/lynnwolters/matching-application/wiki/Client-Side-Component)
+* [Progressive enhancement](https://github.com/lynnwolters/matching-application/wiki/Progressive-enhancement)
+* [API's onderzoek](https://github.com/lynnwolters/matching-application/wiki/API's-onderzoek)
+* [Client-side componenten](https://github.com/lynnwolters/matching-application/wiki/Client-side-componenten)
 
 ## Meta
 
