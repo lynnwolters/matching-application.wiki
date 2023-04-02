@@ -22,6 +22,7 @@
 * [Progressive enhancement](https://github.com/lynnwolters/matching-application/wiki/Progressive-enhancement)
 * [API's onderzoek](https://github.com/lynnwolters/matching-application/wiki/API's-onderzoek)
 * [Client-side componenten](https://github.com/lynnwolters/matching-application/wiki/Client-side-componenten)
+* [Herkansing front-end development](https://github.com/lynnwolters/matching-application/wiki/Herkansing)
 
 ## Meta
 
