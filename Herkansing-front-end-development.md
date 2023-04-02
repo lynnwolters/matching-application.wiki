@@ -1,5 +1,3 @@
-## Herkansing
-
 Voor de herkansing van front-end development (A1) moest ik een API toevoegen omdat ik dat nog niet had gedaan. Deze vereiste had ik helaas over het hoofd gezien bij het beoordelingsformulier en ik moest dat alsnog toepassen zodat ik kon laten zien dat ik de skills bevat om een API toe te voegen en de progressive enhancement kon verbeteren van mijn matching applicatie. 
 
 In mijn [API onderzoek](https://github.com/lynnwolters/matching-application/wiki/API's-onderzoek) had ik al het idee om het input field van de woonplaats zo correct mogelijk te maken door een API te gebruiken die zou checken of het een echte locatie was wat de gebruiker invulde, op deze manier kunnen er nauwelijks fouten worden gemaakt wat betreft het invullen van de woonplaats. Helaas lukte het mij niet om de gevonden API te implementeren omdat dat te lastig was en ik dacht dat het niet persé nodig was. 
